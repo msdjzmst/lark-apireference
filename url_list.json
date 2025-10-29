@@ -1,0 +1,1342 @@
+[
+  {
+    "url": "https://open.larksuite.com/document",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/home/index",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/client-docs/intro",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/getting-started/getting-started",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/client-docs/h5/",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/mcp_introduction",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/home/course",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/home/app-types-introduction/overview",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/home/app-types-introduction/robots-web-applications-and-mini-programs",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uYTM5UjL2ETO14iNxkTN/server-api-list",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ucDOzYjL3gzM24yN4MjN",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uQjL04CN/uYTMuYTMuYTM",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uMTMuMTMuMTM/",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/uYjL24iN/block/guide/block-introduction",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uEzMuEzMuEzM",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uADOy4CM4IjLwgjM",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/getting-started/api-access-token/app-access-token-development-guide",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/getting-started/overview-of-app-scopes",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/home/introduction-to-scope-and-authorization/configure-app-data-permissions",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/getting-started/ip-allowlist",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/getting-started/api-access-token/get-",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/api-call-guide/api-billing",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/getting-started/server-api-list",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/getting-started/scope-list",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uETO1YjLxkTN24SM5UjN",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/getting-started/frequency-control",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/getting-started/terminology",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/getting-started/server-error-codes",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uMzNwEjLzcDMx4yM3ATM/uUzNwEjL1cDMx4SN3ATM",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uMTNz4yM1MjLzUzM",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uQjN3QjL0YzN04CN2cDN",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/ucTMxYjL3ETM24yNxEjN",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/ukDNz4SO0MjL5QzM/get-",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/client-docs/extensions/message-shortcuts",
+    "section": "server-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/event-subscription/overview-of-event-subscription",
+    "section": "server-api-events"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/event-subscription/event-list",
+    "section": "server-api-events"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/event-subscription/outbound_ip/list",
+    "section": "server-api-events"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/event-subscription-guide/event-callback-optimization-guide",
+    "section": "server-api-events"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/event-subscription-guide/event-subscriptions/faq",
+    "section": "server-api-events"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uYDNxYjL2QTM24iN0EjN/event-list",
+    "section": "server-api-events"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/user/events/deleted",
+    "section": "server-api-events"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/chat-member-user/events/added",
+    "section": "server-api-events"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uYDNxYjL2QTM24iN0EjN/event-subscription-configure-/configure-encrypt-key",
+    "section": "server-api-events"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uYDNxYjL2QTM24iN0EjN/event-subscription-configure-/modify-verification-token",
+    "section": "server-api-events"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uYDNxYjL2QTM24iN0EjN/event-subscription-configure-/request-url-configuration-case",
+    "section": "server-api-events"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uYDNxYjL2QTM24iN0EjN/event-subscription-configure-/subscription-event-case",
+    "section": "server-api-events"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uYDNxYjL2QTM24iN0EjN/event-security-verification",
+    "section": "server-api-events"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uYDNxYjL2QTM24iN0EjN/event-subscription-configure-/encrypt-key-encryption-configuration-case",
+    "section": "server-api-events"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/event-subscription-guide",
+    "section": "server-api-events"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/authen-v1/authen/overview",
+    "section": "server-api-auth"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/resources",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/faq",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/user/field-overview",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/user/country-code-description",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/user/create",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/user/patch",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/user/update_user_id",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/user/get",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/user/batch",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/user/find_by_department",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/user/batch_get_id",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/historic-version//user/search-users",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/user/delete",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/user/resurrect",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/user/update",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/scope_authority",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/tenant-v2/tenant-product_assign_info/query",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uUzN04SN3QjL1cDN",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/ukDNz4SO0MjL5QzM/auth-v3/auth/tenant_access_token_internal",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/ukDNz4SO0MjL5QzM/auth-v3/auth/tenant_access_token",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ugTN1YjL4UTN24CO1UjN/trouble-shooting/how-to-obtain-openid",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ugTN1YjL4UTN24CO1UjN/trouble-shooting/how-to-obtain-union-id",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ugTN1YjL4UTN24CO1UjN/trouble-shooting/how-to-obtain-user-id",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/department/field-overview",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/home/user-identity-introduction/introduction",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/image/create",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/user/country-code-description",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/employee_type_enum/list",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ugTN1YjL4UTN24CO1UjN/uQzN1YjL0cTN24CN3UjN",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/user/(/document/ukTMukTMukTM/ugjM14COyUjL4ITN",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uETNz4SM1MjLxUzM/v3/guides/scope_authority",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/user/create",
+    "section": "server-api-contacts"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/im-v1/introduction",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/im-v1/faq",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/im-v1/message/intro",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/message/thread-introduction",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/im-v1/message/create",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/im-v1/message/reply",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/message/update",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/im-v1/message/delete",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/message/forward",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/message/merge_forward",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/thread/forward",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/im-v1/message/read_users",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/im-v1/message/list",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/im-v1/message/get",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/im-v1/message/get-2",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uczM3QjL3MzN04yNzcDN",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ugTN1YjL4UTN24CO1UjN/trouble-shooting/how-to-enable-bot-ability",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/home/introduction-to-scope-and-authorization/availability",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/chat/search",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/chat-id-description",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/im-v1/message/create_json",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/message-development-tutorial/determine-the-api-and-event-to-call",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/ugjM14COyUjL4ITN",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/message/create",
+    "section": "server-api-messaging"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/docs/docx-v1/document-docx/overview",
+    "section": "server-api-docs"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/calendar-v4/calendar-overview",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/calendar-v4/calendar-faq",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/calendar-v4/calendar/introduction",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/calendar-v4/calendar/create",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/calendar-v4/calendar/delete",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/calendar-v4/calendar/primary",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/calendar-v4/calendar/get",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/calendar-v4/freebusy/list",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/calendar-v4/calendar/list",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/calendar-v4/calendar/patch",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/calendar-v4/calendar/search",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/calendar-v4/calendar/subscribe",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/calendar-v4/calendar/unsubscribe",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/calendar-v4/calendar/subscription",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/calendar-v4/calendar/unsubscription",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/authentication-management/access-token/get-user-access-token",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/calendar-v4/calendar/create",
+    "section": "server-api-calendar"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/approval-v4/approval-overview",
+    "section": "server-api-approval"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/approval-v4/approval-related-faqs",
+    "section": "server-api-approval"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/approval-v4/approval/overview-of-approval-resources",
+    "section": "server-api-approval"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/approval-v4/approval/create",
+    "section": "server-api-approval"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/approval-v4/approval/get",
+    "section": "server-api-approval"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/approval-v4/approval/approval-definition-form-control-parameters",
+    "section": "server-api-approval"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/approval-v4/approval/associate-external-options",
+    "section": "server-api-approval"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/approval-v4/approval-error-code",
+    "section": "server-api-approval"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ugTN1YjL4UTN24CO1UjN/trouble-shooting/how-to-choose-which-type-of-token-to-use",
+    "section": "server-api-approval"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uADM4QjLwADO04CMwgDN",
+    "section": "server-api-approval"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/approval-v4/approval/create",
+    "section": "server-api-approval"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/bot/info",
+    "section": "server-api-bot"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/overview",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/faq",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task/overview",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task/create",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task/get",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task/patch",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task/delete",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task/add_members",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task/remove_members",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task/list",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task/tasklists",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task/add_tasklist",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task/remove_tasklist",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task/add_reminders",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task/remove_reminders",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task/add_dependencies",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task/remove_dependencies",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/tasklist/overview",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task-subtask/create",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/custom_field/custom-field-overview",
+    "section": "server-api-tasks"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ucjL34yN/gadget-api-list",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/client-docs/example-code",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/client-docs/gadget/-web-app-api/api-overview",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/client-docs/gadget/-web-app-api/api-scopes",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/client-docs/gadget/-web-app-api/standard-object-input",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/client-docs/gadget/-web-app-api/version-compatibility",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/client-docs/gadget/-web-app-api/errno",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uczNx4yN3EjL3cTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ugzNx4CO3EjL4cTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uQjNx4CN2EjL0YTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uUjNx4SN2EjL1YTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uYjNx4iN2EjL2YTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ugjNx4CO2EjL4YTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uYTN4QjL2UDO04iN1gDN",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uYDO4UjL2gDO14iN4gTN",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ucDO4UjL3gDO14yN4gTN",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ukjNx4SO2EjL5YTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uAzNx4CM3EjLwcTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uEzNx4SM3EjLxcTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uIjNx4iM2EjLyYTM/get-screen-brightness",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uIjNx4iM2EjLyYTM/set-screen-brightness",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ukzNx4SO3EjL5cTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uMjNwEjLzYDMx4yM2ATM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uQjNwEjL0YDMx4CN2ATM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uIzNx4iM3EjLycTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uMzNx4yM3EjLzcTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uUzNx4SN3EjL1cTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uEDOx4SM4EjLxgTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uADOx4CM4EjLwgTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uYzNx4iN3EjL2cTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ugTN4YjL4UDO24CO1gjN",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uMTMx4yMxEjLzETM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ugjNwEjL4YDMx4CO2ATM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uMjN24yM2YjLzYjN",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uUTMx4SNxEjL1ETM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uEjMx4SMyEjLxITM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ucDOx4yN4EjL3gTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ucjMx4yNyEjL3ITM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ugzMx4COzEjL4MTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uAjNwEjLwYDMx4CM2ATM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uIDN14iM0UjLyQTN",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ukTM1EjL5ETNx4SOxUTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uEDN2UjLxQjN14SM0YTN",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uMTN3QjLzUzN04yM1cDN",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uQzMx4CNzEjL0MTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uUzMx4SNzEjL1MTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ukzN4IjL5cDOy4SO3gjM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ukTN3UjL5UzN14SO1cTN",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uETM04SMxQjLxEDN",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ugDOz4CO4MjL4gzM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ukTN24SO1YjL5UjN",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ukzMy4SOzIjL5MjM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ugzMy4COzIjL4MjM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ukDNy4SO0IjL5QjM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ugDNy4CO0IjL4QjM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uYTO4UjL2kDO14iN5gTN",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uUTOz4SN5MjL1kzM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uUDN1EjL1QTNx4SN0UTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uQTOz4CN5MjL0kzM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ugjN1EjL4YTNx4CO2UTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ukDN4IjL5QDOy4SO0gjM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uczN1EjL3cTNx4yN3UTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uMDN4IjLzQDOy4yM0gjM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uUzN1EjL1cTNx4SN3UTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uYzN1EjL2cTNx4iN3UTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ukzM4IjL5MDOy4SOzgjM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uADN4IjLwQDOy4CM0gjM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uEDN4IjLxQDOy4SM0gjM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uQDO1EjL0gTNx4CN4UTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uUDO1EjL1gTNx4SN4UTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uADO1EjLwgTNx4CM4UTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ukzN1EjL5cTNx4SO3UTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uMDO1EjLzgTNx4yM4UTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uEDO1EjLxgTNx4SM4UTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uIDO1EjLygTNx4iM4UTM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uQDN4IjL0QDOy4CN0gjM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uUDN4IjL1QDOy4SN0gjM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/uYDN4IjL2QDOy4iN0gjM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uYjL24iN/ucDN4IjL3QDOy4yN0gjM",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/historic-version/im-chat/group-chat/events",
+    "section": "client-api"
+  },
+  {
+    "url": "https://open.larksuite.com/document/mcp_open_tools/call-feishu-mcp-server-in-remote-mode",
+    "section": "mcp"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/mcp_installation",
+    "section": "mcp"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/advanced-configuration",
+    "section": "mcp"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/use_cases",
+    "section": "mcp"
+  },
+  {
+    "url": "https://open.larksuite.com/document/client-docs/gadget/-web-app-api/open-ability/login/20220308",
+    "section": "mcp"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/develop-mcp-intelligent-assistant-bot",
+    "section": "mcp"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/department/field-overview",
+    "section": "server-api-organization"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/department/create",
+    "section": "server-api-organization"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/department/patch",
+    "section": "server-api-organization"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/department/update",
+    "section": "server-api-organization"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/department/update_department_id",
+    "section": "server-api-organization"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/department/unbind_department_chat",
+    "section": "server-api-organization"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/department/get",
+    "section": "server-api-organization"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/department/batch",
+    "section": "server-api-organization"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/department/children",
+    "section": "server-api-organization"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/department/parent",
+    "section": "server-api-organization"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/department/search",
+    "section": "server-api-organization"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/contact-v3/department/delete",
+    "section": "server-api-organization"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/department/create",
+    "section": "server-api-organization"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/group/overview",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/group/chat/intro",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/group/chat/chat-id-description",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/group/chat/create",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/group/chat/delete",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/group/chat/update",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/group/chat/update-2",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/group/chat/get",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/group/chat/put_top_notice",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/group/chat/delete_top_notice",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/group/chat/list",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/group/chat/search",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/group/chat/get-2",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/group/chat/link",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/chat-members/create",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ugTN1YjL4UTN24CO1UjN/trouble-shooting/how-to-obtain-app-id",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/chat/create",
+    "section": "server-api-group-chat"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/im-v1/message-card/overview",
+    "section": "server-api-lark-card"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/im-v1/message-card/patch",
+    "section": "server-api-lark-card"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/im-v1/message-card/delay-update-message-card",
+    "section": "server-api-lark-card"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/im-v1/message-card/send-message-cards-that-are-only-visible-to-certain-people",
+    "section": "server-api-lark-card"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/im-v1/message-card/delete-message-cards-that-are-only-visible-to-certain-people",
+    "section": "server-api-lark-card"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uEjNwUjLxYDM14SM2ATN",
+    "section": "server-api-lark-card"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/im-v1/pin/list",
+    "section": "server-api-lark-card"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/message-card/overview",
+    "section": "server-api-lark-card"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/vc-v1/meeting/create",
+    "section": "server-api-video-conferencing"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/attendance-v1/overview",
+    "section": "server-api-attendance"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/attendance-v1/attendance-development-guidelines",
+    "section": "server-api-attendance"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/attendance-v1/user_task/query",
+    "section": "server-api-attendance"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/attendance-v1/user_task/get",
+    "section": "server-api-attendance"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/attendance-v1/user_task/query-2",
+    "section": "server-api-attendance"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/attendance-v1/user_task/batch_create",
+    "section": "server-api-attendance"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/attendance-v1/user_task/query",
+    "section": "server-api-attendance"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/mail-v1/mailgroup/create",
+    "section": "server-api-email"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/mail-v1/mailgroup/delete",
+    "section": "server-api-email"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/mail-v1/mailgroup/patch",
+    "section": "server-api-email"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/mail-v1/mailgroup/update",
+    "section": "server-api-email"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/mail-v1/mailgroup/get",
+    "section": "server-api-email"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/mail-v1/mailgroup/list",
+    "section": "server-api-email"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/mail-v1/mailgroup/overview",
+    "section": "server-api-email"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/mail-v1/user_mailbox-mail_contact/create",
+    "section": "server-api-email"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/mail-v1/user_mailbox-rule/reorder",
+    "section": "server-api-email"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/mail-v1/mailgroup/create",
+    "section": "server-api-email"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/minutes-v1/minute/get",
+    "section": "server-api-minutes"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/feed-v1/feed/create",
+    "section": "server-api-feed"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/application-v6/application/get",
+    "section": "server-api-app-info"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/company/get",
+    "section": "server-api-company-info"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/user-setting/get",
+    "section": "server-api-personal-settings"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/admin-v1/admin_dept_stat/list",
+    "section": "server-api-admin"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/admin-v1/admin_user_stat/list",
+    "section": "server-api-admin"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/admin-v1/password/reset",
+    "section": "server-api-admin"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/admin-v1/admin_dept_stat/list",
+    "section": "server-api-admin"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/workplace-v1/workplace_block_access_data/search",
+    "section": "server-api-workplace"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/ai-v1/ai/detect_text_language",
+    "section": "server-api-ai"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/moments-v1/post/create",
+    "section": "server-api-moments"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/okr-v1/objective/create",
+    "section": "server-api-okr"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/security_and_compliance-v1/openapi_log/list",
+    "section": "server-api-security"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mdm-v1/user_auth_data_relation/search",
+    "section": "server-api-mdm"
+  },
+  {
+    "url": "https://open.larksuite.com/document/home/intro",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uITNz4iM1MjLyUzM",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/docs-overview",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/docs-faq",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/bitable-v1/bitable-overview",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/bitable-v1/faq",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/bitable-v1/bitable-structure",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/bitable-v1/app-table-record/bitable-record-data-structure-overview",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/bitable-v1/app-table-record/record-filter-guide",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/bitable-v1/app-table-record/add-a-sub-record-in-a-base-table",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/bitable-v1/app-table-record/create",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/bitable-v1/app-table-record/update",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/bitable-v1/app-table-record/search",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/bitable-v1/app-table-record/delete",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/bitable-v1/app-table-record/batch_create",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/bitable-v1/app-table-record/batch_update",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/bitable-v1/app-table-record/batch_get",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/bitable-v1/app-table-record/batch_delete",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/events",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uczNzUjL3czM14yN3MTN",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/bitable/notification",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/bitable-v1/app-table-record/create",
+    "section": "server-api-bitable"
+  }
+]

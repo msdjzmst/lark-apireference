@@ -1,0 +1,90 @@
+[
+  {
+    "url": "https://open.larksuite.com/document/home/intro",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uITNz4iM1MjLyUzM",
+    "section": "developer-guides"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/docs-overview",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/docs-faq",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/bitable-v1/bitable-overview",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/bitable-v1/faq",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/bitable-v1/bitable-structure",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/bitable-v1/app-table-record/bitable-record-data-structure-overview",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/bitable-v1/app-table-record/record-filter-guide",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/bitable-v1/app-table-record/add-a-sub-record-in-a-base-table",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/bitable-v1/app-table-record/create",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/bitable-v1/app-table-record/update",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/bitable-v1/app-table-record/search",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/bitable-v1/app-table-record/delete",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/bitable-v1/app-table-record/batch_create",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/bitable-v1/app-table-record/batch_update",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/bitable-v1/app-table-record/batch_get",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/bitable-v1/app-table-record/batch_delete",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/server-docs/docs/events",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/ukTMukTMukTM/uczNzUjL3czM14yN3MTN",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/bitable/notification",
+    "section": "server-api-bitable"
+  },
+  {
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/bitable-v1/app-table-record/create",
+    "section": "server-api-bitable"
+  }
+]

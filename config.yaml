@@ -1,0 +1,151 @@
+# Lark API Reference Scraper Configuration
+
+# Base URLs to start crawling from
+base_urls:
+  # Developer Guides
+  - url: https://open.larksuite.com/document/client-docs/intro
+    section: developer-guides
+
+  # Server API - Getting Started
+  - url: https://open.larksuite.com/document/server-docs/getting-started/getting-started
+    section: server-api
+
+  # Server API - Events and Callbacks
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/event-subscription-guide
+    section: server-api-events
+
+  # Server API - Authentication
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/authen-v1/authen/overview
+    section: server-api-auth
+
+  # Server API - Contacts
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/user/create
+    section: server-api-contacts
+
+  # Server API - Messaging
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/message/create
+    section: server-api-messaging
+
+  # Server API - Docs
+  - url: https://open.larksuite.com/document/server-docs/docs/docs/docx-v1/document-docx/overview
+    section: server-api-docs
+
+  # Server API - Calendar
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/calendar-v4/calendar/create
+    section: server-api-calendar
+
+  # Server API - Approval
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/approval-v4/approval/create
+    section: server-api-approval
+
+  # Server API - Bot
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/bot/info
+    section: server-api-bot
+
+  # Server API - Tasks
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/task-v2/task/create
+    section: server-api-tasks
+
+  # Server API - Bitable (Base) (🔴 High Priority - IMPORTANT!)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/bitable-v1/app-table-record/create
+    section: server-api-bitable
+
+  # Server API - Organization (🔴 High Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/department/create
+    section: server-api-organization
+
+  # Server API - Group Chat (🔴 High Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/chat/create
+    section: server-api-group-chat
+
+  # Server API - Lark Card (🔴 High Priority - IMPORTANT!)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/im-v1/message-card/overview
+    section: server-api-lark-card
+
+  # Server API - Video Conferencing (🔴 High Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/vc-v1/meeting/create
+    section: server-api-video-conferencing
+
+  # Server API - Attendance (🔴 High Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/attendance-v1/user_task/query
+    section: server-api-attendance
+
+  # Server API - Email (🔴 High Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/mail-v1/mailgroup/create
+    section: server-api-email
+
+  # Server API - Minutes (🔴 High Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/minutes-v1/minute/get
+    section: server-api-minutes
+
+  # Server API - Feed (🟡 Medium Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/feed-v1/feed/create
+    section: server-api-feed
+
+  # Server API - App Information (🟡 Medium Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/application-v6/application/get
+    section: server-api-app-info
+
+  # Server API - Company Information (🟡 Medium Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/company/get
+    section: server-api-company-info
+
+  # Server API - Personal Settings (🟡 Medium Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/contact-v3/user-setting/get
+    section: server-api-personal-settings
+
+  # Server API - Admin (🟡 Medium Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/admin-v1/admin_dept_stat/list
+    section: server-api-admin
+
+  # Server API - Workplace (🟡 Medium Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/workplace-v1/workplace_block_access_data/search
+    section: server-api-workplace
+
+  # Server API - AI (🟢 Low Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/ai-v1/ai/detect_text_language
+    section: server-api-ai
+
+  # Server API - Moments (🟢 Low Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/moments-v1/post/create
+    section: server-api-moments
+
+  # Server API - OKR (🟢 Low Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/okr-v1/objective/create
+    section: server-api-okr
+
+  # Server API - Security and Compliance (🟢 Low Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/security_and_compliance-v1/openapi_log/list
+    section: server-api-security
+
+  # Server API - Feishu Master Data Management (🟢 Low Priority)
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mdm-v1/user_auth_data_relation/search
+    section: server-api-mdm
+
+  # Client API (H5)
+  - url: https://open.larksuite.com/document/client-docs/h5/
+    section: client-api
+
+  # MCP Integration
+  - url: https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/mcp_introduction
+    section: mcp
+
+# Scraper settings
+settings:
+  # Wait time for page to load (milliseconds)
+  page_load_timeout: 10000
+
+  # Delay between page requests (seconds)
+  request_delay: 1.0
+
+  # Maximum retries for failed requests
+  max_retries: 3
+
+  # Skip existing markdown files
+  skip_existing: true
+
+  # Headless browser mode
+  headless: true
+
+  # Output directory for markdown files
+  output_dir: docs

@@ -1,0 +1,13 @@
+# Test configuration - single page scraping
+
+base_urls:
+  - url: https://open.larksuite.com/document/client-docs/intro
+    section: developer-guides
+
+settings:
+  page_load_timeout: 10000
+  request_delay: 1.0
+  max_retries: 3
+  skip_existing: false
+  headless: true
+  output_dir: docs
