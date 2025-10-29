@@ -41,15 +41,39 @@ claude mcp list
 
 `library-mcp: ✓ Connected` と表示されていれば使用可能です。
 
-### 2. API検索方法
+### 2. プログラム開発での使い方
 
-Claude CodeのチャットでLark APIについて質問すると、library-mcpが自動的にドキュメントを検索します：
+Claude Codeで「〜〜のような仕組みを作りたい」とタスクを依頼すると、Claude CodeやLLMがlibrary-mcpを使ってLark APIリファレンスを自動的に調査し、適切なAPIを選択してプログラムを作成します。
 
 **例：**
 
-- 「Larkでメッセージを送信するAPIは？」
-- 「カレンダーイベントを作成する方法を教えて」
-- 「グループチャットのAPIパラメータを確認したい」
+- 「Larkでメッセージを自動送信する仕組みを作りたい」
+  → library-mcpがメッセージAPI仕様を検索し、送信プログラムを自律的に作成
+
+- 「カレンダーの予定を一括登録するスクリプトを作りたい」
+  → カレンダーAPI仕様を調べ、イベント作成処理を実装
+
+- 「Baseのテーブルにデータを定期的に入れる仕組みを作りたい」
+  → Bitable API仕様を参照し、レコード挿入のコードを生成
+
+**ポイント：**
+
+- APIの詳細を事前に調べる必要はありません
+- Claude Codeが必要に応じてlibrary-mcpでAPIリファレンスを検索します
+- 「何を作りたいか」を伝えるだけで、適切なAPIを使ったプログラムが完成します
+
+**library-mcpに情報がない場合：**
+
+Claude Codeがlibrary-mcpで必要な情報を見つけられない場合、以下を自律的に実行します：
+
+1. [Lark Open Platform](https://open.larksuite.com/document/)で該当APIのドキュメントURLを確認
+2. `config.yaml`に新しいセクションを追加
+3. `python scraper_phase1_resume.py` を実行して新規URLを収集
+4. `python scraper_phase2_new.py` を実行してドキュメントをスクレイピング
+5. library-mcpが自動的に新しいファイルをインデックス化
+6. 取得した情報をもとにプログラムを作成
+
+このプロセスは完全に自動化されており、ユーザーの介入は不要です。
 
 ### 3. Markdownファイルの構造
 
@@ -122,11 +146,11 @@ settings:
 
 ## 追加のAPIドキュメント取得方法
 
-library-mcpで検索しても必要な情報が見つからない場合、以下の手順で追加でスクレイピングできます：
+library-mcpで検索しても必要な情報が見つからない場合、Claude Codeが以下の手順で自律的にスクレイピングを実行します：
 
 ### 1. 不足しているセクションを特定
 
-Claude Codeで検索しても見つからないAPIがある場合、[Lark Open Platform](https://open.larksuite.com/document/)で該当ドキュメントを確認します。
+Claude Codeがlibrary-mcpで情報を見つけられない場合、[Lark Open Platform](https://open.larksuite.com/document/)で該当ドキュメントURLを確認します。
 
 ### 2. config.yamlにセクションを追加
 
@@ -211,13 +235,12 @@ playwright install --force chromium
 
 ## ファイル構成
 
-- `scraper.py` - メインスクレイパー（フルスクレイピング）
-- `scraper_phase1_resume.py` - URL収集のみ（重複回避）
-- `scraper_phase2.py` - 既存URLリストからスクレイピング
+- `scraper.py` - メインスクレイパー（初回フルスクレイピング）
+- `scraper_phase1_resume.py` - 新規URL収集（重複回避）
 - `scraper_phase2_new.py` - 新規URLのみスクレイピング
 - `config.yaml` - スクレイパー設定
-- `url_list.json` - 収集済みURL（313個）
-- `docs/` - 取得済みMarkdownファイル（291個）
+- `url_list.json` - 収集済みURL（335個）
+- `docs/` - 取得済みMarkdownファイル（311個）
 
 ## 技術仕様
 
